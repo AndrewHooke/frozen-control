@@ -1,0 +1,1 @@
+{"content":"Для включения возможности использовать торговый автомат нужно задать id торгового автомата (mctech:vending_machine) в значение флага allowed-interact\r\n\r\n/rg flag название_региона allowed-interact mctech:vending_machine","updated_at":"2026-02-01 16:50:45"}

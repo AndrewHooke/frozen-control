@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frozen — нет соединения</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <a class="brand" href="./"><img src="./img/logo_header.png" alt="Frozen Tech"></a>
+      <span class="spacer"></span>
+      <a href="./">На главную</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="card">
+      <h2 style="margin-top:0">Соединение потеряно</h2>
+      <p style="color:var(--muted); line-height:1.4">
+        Сейчас сервер не отвечает или сеть нестабильна. Обновите страницу через пару секунд.
+      </p>
+      <div class="actions" style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+        <button class="primary" onclick="location.reload()">Обновить</button>
+        <button onclick="history.back()">Назад</button>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
